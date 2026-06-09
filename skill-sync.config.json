@@ -1,0 +1,9 @@
+{
+  "hubPath": "/Users/sure/agent-skills",
+  "defaultRemote": "git@github.com:Mrsure0324/agent-skills.git",
+  "defaultBranch": "main",
+  "symlinkToCursor": true,
+  "cursorSkillsPath": "/Users/sure/.cursor/skills",
+  "commitPrefix": "skill:",
+  "excludePatterns": [".DS_Store", "node_modules", ".git"]
+}
